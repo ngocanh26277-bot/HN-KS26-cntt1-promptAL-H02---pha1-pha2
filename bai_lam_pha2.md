@@ -4,7 +4,7 @@
 - **Họ tên:**NGUYỄN THỊ NGỌC ÁNH
 - **Lớp:**CNTT1
 - **Link repository Pha2:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** 
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** https://github.com/ngocanh26277-bot/HN-KS26-cntt1-promptAL-H02---pha1-pha2/edit/main/bai_lam_pha2.md
 
 > Pha 2 (20 phút cuối). Mỗi mục: mở cuộc trò chuyện mới, gửi nguyên văn prompt đã viết trong bai_lam_pha1.md, dán câu trả lời và link chia sẻ vào đây. Xong, kéo thả file này vào repository Pha2.
 
