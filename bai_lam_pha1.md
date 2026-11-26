@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:**NGuyễn thị ngọc ánh
 - **Lớp:**cntt1 
-- **Link repository Pha1:**
+- **Link repository Pha1:**https://github.com/ngocanh26277-bot/HN-KS26-cntt1-promptAL-H02---pha1-pha2/blob/main/bai_lam_pha1.md
 
 > Pha 1 (70 phút đầu, KHÔNG dùng AI). Viết xong, kéo thả file này vào repository Pha1 trước mốc giờ giám thị công bố.
 
